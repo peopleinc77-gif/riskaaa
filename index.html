@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Her Special Day</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <section id="countdown-section" class="active">
+        <div class="container">
+            <h2 class="title">Her Special Day is Coming</h2>
+            <p class="subtitle">Sesuatu yang indah sedang menunggumu...</p>
+            <div class="countdown">
+                <div class="time-box"><span id="days">00</span><p>Hari</p></div>
+                <div class="time-box"><span id="hours">00</span><p>Jam</p></div>
+                <div class="time-box"><span id="minutes">00</span><p>Menit</p></div>
+                <div class="time-box"><span id="seconds">00</span><p>Detik</p></div>
+            </div>
+            <button id="btn-gift" class="btn hidden" onclick="nextSection('gift-section')">Buka Kadomu 🎁</button>
+        </div>
+    </section>
+
+    <section id="gift-section">
+        <div class="container">
+            <h2 class="title">Ada Sesuatu Untukmu ✨</h2>
+            <div class="gift-box" onclick="nextSection('letter-section')">
+                🎁
+            </div>
+            <p class="hint">Klik kadonya untuk membuka...</p>
+        </div>
+    </section>
+
+    <section id="letter-section">
+        <div class="container letter-box">
+            <h2 class="title">Happy Birthday Sayang! ❤️</h2>
+            <div class="letter-content">
+                <p>Selamat ulang tahun yang ke-XX (isi umur pacar) ! 🥳</p>
+                <p>Hari ini adalah hari yang paling spesial buat aku, karena hari ini adalah hari lahirnya orang yang paling berharga di hidupku.</p>
+                <p>Terima kasih ya sudah selalu ada, selalu sabar, dan selalu jadi penyemangat aku. Aku bersyukur banget bisa kenal dan punya kamu sekarang.</p>
+                <p>Semoga kamu sehat selalu, panjang umur, dimudahkan segala urusannya, dan semua impian kamu bisa tercapai satu per satu. Tetap jadi pribadi yang baik ya.</p>
+                <p>I love you today, tomorrow, and always. 💖</p>
+            </div>
+            <button class="btn" onclick="nextSection('gallery-section')">Lihat Memori Kita 📸</button>
+        </div>
+    </section>
+
+    <section id="gallery-section">
+        <div class="container">
+            <h2 class="title">Our Memories 👩‍❤️‍👨</h2>
+            <div class="gallery">
+                <div class="polaroid"><img src="foto1.jpg" alt="Foto 1"><p>Saat Pertama Jalan</p></div>
+                <div class="polaroid"><img src="foto2.jpg" alt="Foto 2"><p>Ulang Tahun Kamu</p></div>
+                <div class="polaroid"><img src="foto3.jpg" alt="Foto 3"><p>Makan Bareng</p></div>
+                <div class="polaroid"><img src="foto4.jpg" alt="Foto 4"><p>Konyol Berdua</p></div>
+            </div>
+            <button class="btn" onclick="nextSection('video-section')">Terakhir Dari Aku 🎬</button>
+        </div>
+    </section>
+
+    <section id="video-section">
+        <div class="container">
+            <h2 class="title">A Moment For You 🎥</h2>
+            <video controls width="100%" class="custom-video">
+                <source src="video.mp4" type="video/mp4">
+                Browser kamu tidak mendukung video html5.
+            </video>
+            <div class="closing">
+                <h3 class="fade-in">With All My Love</h3>
+                <h2 class="fade-in">Always & Forever ❤️</h2>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
